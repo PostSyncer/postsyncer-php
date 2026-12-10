@@ -1,0 +1,38 @@
+{
+    "name": "postsyncer/postsyncer-php",
+    "description": "Official PHP SDK for the PostSyncer Unified Social Media API (14 networks, headless OAuth connect links, multi-tenant workspaces, webhooks).",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://postsyncer.com/docs",
+    "keywords": [
+        "postsyncer",
+        "social-media-api",
+        "unified-social-api",
+        "instagram",
+        "tiktok",
+        "linkedin",
+        "youtube",
+        "webhooks"
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PostSyncer\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PostSyncer\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
